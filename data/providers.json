@@ -1,8 +1,8 @@
 {
   "meta": {
     "version": "1.0.0",
-    "updated": "2026-10-22",
-    "count": 25,
+    "updated": "2026-12-14",
+    "count": 26,
     "note": "Curated index of AI providers that offer free or trial API access. Figures are transcribed from official docs on the verified date. Limits change without notice - always confirm in the provider console before relying on a quota."
   },
   "providers": [
@@ -530,6 +530,42 @@
       "notes": "Note the '/v3/openai' path segment - the base URL differs from most OpenAI-compatible providers and is a common misconfiguration. Trial balance is consumed by image generation very quickly.",
       "verified": "2026-10-22",
       "confidence": "low"
+    },
+    {
+      "id": "yisamaapi",
+      "name": "YisamaAPI",
+      "vendor": "YisamaAPI",
+      "kind": "aggregator",
+      "access": "trial-credits",
+      "summary": "Third-party API gateway with US$1 in one-time signup credit and optional daily check-ins.",
+      "models": [
+        "gpt-5.6-sol",
+        "gpt-5.6-luna",
+        "gpt-6.1-terra",
+        "gpt-6-sol",
+        "gpt-6-luna",
+        "codex-auto-review",
+        "gpt-6-astra",
+        "gpt-5.6-terra",
+        "gpt-6.1-sol"
+      ],
+      "limits": {
+        "text": "The daily shared pool is site-wide, not a per-user allowance. Access under that group ends when the pool runs out for the day."
+      },
+      "openaiCompatible": true,
+      "apiBase": "https://api.yisama.asia/v1",
+      "creditCard": false,
+      "regions": "QQ registration required; regional availability unconfirmed",
+      "tags": [
+        "trial-credits",
+        "aggregator"
+      ],
+      "signup": "https://api.yisama.asia/register",
+      "docs": "https://ocnakk5bgrbz.feishu.cn/wiki/HZE0wQ5pBiJunZk9HKqcliTOnj2",
+      "pricing": "https://api.yisama.asia/pricing",
+      "notes": "Operator submission. The US$1 signup credit never expires and is available until spent. The listed models are from the separate daily shared group. Other groups use metered billing.",
+      "verified": "2026-12-14",
+      "confidence": "medium"
     }
   ]
 }
